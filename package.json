@@ -1,0 +1,16 @@
+{
+  "name": "dazxneltraz-agent",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dazxneltraz Agent — web AI chat dengan panel admin multi provider (Node.js/Express).",
+  "engines": { "node": ">=18.17" },
+  "main": "server/index.mjs",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
